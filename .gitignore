@@ -153,3 +153,5 @@ dump.rdb
 # Keep directories with .keep files
 !.keep
 !.gitkeep
+
+/config/credentials/development.key
