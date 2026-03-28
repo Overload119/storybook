@@ -41,7 +41,7 @@ gem 'thruster', require: false
 # Background job processing with Sidekiq
 gem 'sidekiq', '~> 7.2'
 gem 'sidekiq-cron', '~> 1.12'
-gem 'sidekiq-unique-jobs', '~> 8.0'
+gem 'sidekiq-unique-jobs', '~> 8.1'
 
 # Redis for Sidekiq
 gem 'redis', '~> 5.0'
