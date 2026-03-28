@@ -17,7 +17,7 @@ gem 'jbuilder'
 gem 'http'
 
 # Inertia.js Rails adapter
-gem 'inertia_rails', '~> 3.6'
+gem 'inertia_rails', '~> 3.19'
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
